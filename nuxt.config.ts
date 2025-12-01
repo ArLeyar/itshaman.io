@@ -13,6 +13,10 @@ export default defineNuxtConfig({
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'description', content: 'itshaman.io - Minimalistic digital experience' }
+      ],
+      link: [
+        { rel: 'icon', type: 'image/svg+xml', href: '/itshaman.io/favicon.svg' },
+        { rel: 'icon', type: 'image/x-icon', href: '/itshaman.io/favicon.ico' }
       ]
     }
   }
